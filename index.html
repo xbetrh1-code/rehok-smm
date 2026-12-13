@@ -1,140 +1,303 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="google-site-verification" content="AIBqtKvlBvovfif-1K7xe1L2lhtb6DcIcU6VvmXfo8M" />
-<title>REHOK SMM</title>
+<meta name="google-site-verification" content="AIBqtKvlBvovfif-1K7xe1L2lhtb6DcIcU6VvmXfo8M">
+<meta name="description" content="REHOK SMM - Professional social media services, design and video editing.">
+<meta name="theme-color" content="#080d18">
+<title>REHOK SMM | Social Media Services</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#080d18;color:white}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #26334a}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Tahoma,sans-serif;background:#080d18;color:white;line-height:1.7}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:1px solid #26334a}
 .logo{font-size:25px;font-weight:900;color:#42a5ff}
 .logo span{color:white}
-nav a{color:#c4d0e2;text-decoration:none;margin-left:15px;font-size:14px}
-.hero{text-align:center;padding:75px 20px 55px}
-.tag{color:#42a5ff;font-size:13px;letter-spacing:3px}
-h1{font-size:42px;margin:20px 0}
+.header-right{display:flex;align-items:center;gap:18px}
+nav{display:flex;gap:16px}
+nav a{color:#c4d0e2;text-decoration:none;font-size:14px}
+nav a:hover{color:#42a5ff}
+.lang-btn{background:#1688f8;color:white;border:0;padding:9px 15px;border-radius:7px;font-weight:bold;cursor:pointer}
+.hero{text-align:center;padding:80px 20px;background:radial-gradient(ellipse at top,#142b49,#080d18 70%)}
+.tag{color:#42a5ff;font-size:13px;letter-spacing:2px;font-weight:bold}
+h1{font-size:clamp(32px,6vw,50px);margin:20px 0}
 h1 span{color:#42a5ff}
-.hero p{color:#aab7ca;line-height:1.7;max-width:550px;margin:auto}
-.btn{display:inline-block;margin-top:25px;padding:14px 27px;background:#1688f8;color:white;text-decoration:none;border-radius:8px;font-weight:bold}
-section{padding:45px 7%}
-h2{text-align:center;font-size:27px;margin-bottom:30px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#111b2d;border:1px solid #25344d;padding:25px;border-radius:13px}
+.hero p,.intro{color:#aab7ca;max-width:650px;margin:auto}
+.btn{display:inline-block;margin-top:25px;padding:13px 26px;background:#1688f8;color:white;text-decoration:none;border-radius:8px;font-weight:bold}
+section{padding:55px 6%}
+h2{text-align:center;font-size:29px;margin-bottom:12px}
+.intro{text-align:center;margin-bottom:30px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:18px}
+.card{background:#111b2d;border:1px solid #25344d;padding:23px;border-radius:13px;display:flex;flex-direction:column}
+.card:hover{border-color:#42a5ff}
 .emoji{font-size:30px}
-.card h3{margin:15px 0 10px}
-.card p{color:#aab7ca;font-size:14px;line-height:1.6}
-.card a{color:#42a5ff;display:inline-block;margin-top:18px;text-decoration:none}
-.panel{max-width:600px;margin:auto;background:#111b2d;padding:25px;border-radius:13px}
-label{display:block;margin:15px 0 8px;color:#c4d0e2}
-input,select,textarea{width:100%;padding:13px;background:#080d18;border:1px solid #34445e;border-radius:7px;color:white}
-button{width:100%;padding:14px;margin-top:20px;background:#1688f8;color:white;border:0;border-radius:7px;font-weight:bold;font-size:16px}
-footer{text-align:center;padding:30px;color:#8291a8;border-top:1px solid #202b40;font-size:13px}
-@media(max-width:600px){h1{font-size:32px}nav a{margin-left:8px;font-size:12px}}
+.card h3{font-size:18px;margin:12px 0}
+.card p{font-size:14px;color:#aab7ca;flex:1}
+.price{font-size:25px;font-weight:bold;color:#42a5ff;margin-top:15px}
+.price small{font-size:12px;color:#aab7ca;font-weight:normal}
+.card button{margin-top:14px;padding:11px;background:#1688f8;color:white;border:0;border-radius:7px;font-weight:bold;cursor:pointer}
+.offer{max-width:700px;margin:30px auto 0;padding:20px;text-align:center;background:#111b2d;border:1px solid #25344d;border-radius:12px}
+.offer p{color:#aab7ca;font-size:14px}
+.panel{max-width:620px;margin:auto;background:#111b2d;border:1px solid #25344d;padding:25px;border-radius:13px}
+label{display:block;margin:14px 0 7px;color:#c4d0e2;font-size:14px}
+input,select,textarea{width:100%;padding:13px;background:#080d18;border:1px solid #34445e;border-radius:7px;color:white;font-size:15px;font-family:inherit}
+textarea{resize:vertical}
+.submit-btn{width:100%;padding:14px;margin-top:20px;background:#1688f8;color:white;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer}
+.note{text-align:center;color:#8291a8;font-size:12px;margin-top:12px}
+footer{text-align:center;padding:30px 15px;color:#8291a8;border-top:1px solid #202b40;font-size:13px}
+footer strong{color:#42a5ff}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:13px 18px;border-radius:50px;text-decoration:none;font-weight:bold;z-index:9999;box-shadow:0 4px 12px #000}
+body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+body[dir="rtl"] header,body[dir="rtl"] .header-right{direction:rtl}
+body[dir="rtl"] .whatsapp{right:auto;left:20px}
+body[dir="rtl"] .tag{letter-spacing:0}
+@media(max-width:600px){
+header{justify-content:center}
+.header-right{width:100%;justify-content:center;flex-wrap:wrap}
+nav{gap:13px}
+section{padding:42px 5%}
+.hero{padding:60px 18px}
+}
 </style>
 </head>
-<body>
+
+<body dir="ltr">
+
 <header>
 <div class="logo">REHOK <span>SMM</span></div>
+<div class="header-right">
 <nav>
-<a href="#services">Services</a>
-<a href="#order">Contact</a>
+<a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+<a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+<a href="#order" data-en="Contact" data-ar="تواصل معنا">Contact</a>
 </nav>
+<button class="lang-btn" id="languageBtn" type="button">العربية</button>
+</div>
 </header>
 
-<div class="hero">
-<div class="tag">YOUR DIGITAL GROWTH PARTNER</div>
-<h1>Grow Your <span>Social Media</span></h1>
-<p>Discover professional marketing services to build your online presence and grow your business.</p>
-<a class="btn" href="#services">Explore Services</a>
+<main>
+<div class="hero" id="home">
+<div class="tag" data-en="YOUR DIGITAL GROWTH PARTNER" data-ar="شريكك في النمو الرقمي">YOUR DIGITAL GROWTH PARTNER</div>
+<h1>
+<span data-en="Grow Your" data-ar="طوّر">Grow Your</span>
+<span data-en="Social Media" data-ar="حضورك الرقمي">Social Media</span>
+</h1>
+<p data-en="Professional social media services to improve your online presence, create better content and grow your business."
+data-ar="خدمات احترافية لتطوير حسابات التواصل الاجتماعي وتصميم المحتوى ومساعدة مشروعك على النمو.">
+Professional social media services to improve your online presence, create better content and grow your business.
+</p>
+<a class="btn" href="#services" data-en="Explore Services" data-ar="اكتشف خدماتنا">Explore Services</a>
 </div>
 
 <section id="services">
-<h2>Our Services</h2>
-<div class="services">
-<div class="card">
-<div class="emoji">📸</div>
-<h3>Instagram Marketing</h3>
-<p>Content strategy, campaign management and account analysis.</p>
-<a href="#order">Learn more →</a>
-</div>
-<div class="card">
-<div class="emoji">🎵</div>
-<h3>TikTok Marketing</h3>
-<p>Video strategies, creative campaigns and audience research.</p>
-<a href="#order">Learn more →</a>
-</div>
-<div class="card">
-<div class="emoji">📘</div>
-<h3>Facebook Marketing</h3>
-<p>Page management, advertising and business growth.</p>
-<a href="#order">Learn more →</a>
-</div>
-<div class="card">
-<div class="emoji">▶️</div>
-<h3>YouTube Marketing</h3>
-<p>Channel optimization, content planning and reports.</p>
-<a href="#order">Learn more →</a>
-</div>
+<h2 data-en="Our Services & Prices" data-ar="خدماتنا وأثمنتنا">Our Services & Prices</h2>
+<p class="intro" data-en="Affordable launch prices for our first customers."
+data-ar="أثمنة افتتاحية مناسبة لزبنائنا الأوائل.">
+Affordable launch prices for our first customers.
+</p>
+
+<div class="services" id="servicesGrid"></div>
+
+<div class="offer">
+<h3 data-en="Special Launch Prices" data-ar="أثمنة افتتاحية خاصة">Special Launch Prices</h3>
+<p data-en="Contact us to discuss your project and choose the right service."
+data-ar="تواصل معنا لمناقشة مشروعك واختيار الخدمة المناسبة.">
+Contact us to discuss your project and choose the right service.
+</p>
 </div>
 </section>
 
 <section id="order">
-<h2>Request a Service</h2>
+<h2 data-en="Request a Service" data-ar="اطلب خدمة">Request a Service</h2>
+<p class="intro" data-en="Tell us what you need. We will contact you through WhatsApp."
+data-ar="شرح لينا شنو محتاج، وغادي نتواصلو معاك عبر واتساب.">
+Tell us what you need. We will contact you through WhatsApp.
+</p>
+
 <div class="panel">
 <form id="requestForm">
-<label>Your Name</label>
-<input type="text" placeholder="Enter your name" required>
-<label>Email</label>
-<input type="email" placeholder="Enter your email" required>
-<label>Choose a Platform</label>
-<select required>
+<label data-en="Your Name" data-ar="الاسم الكامل">Your Name</label>
+<input id="customerName" type="text" required placeholder="Enter your name">
+
+<label data-en="Email Address" data-ar="البريد الإلكتروني">Email Address</label>
+<input id="customerEmail" type="email" required placeholder="Enter your email">
+
+<label data-en="Choose a Platform" data-ar="اختر المنصة">Choose a Platform</label>
+<select id="platform" required>
 <option value="">Select platform</option>
 <option>Instagram</option>
 <option>TikTok</option>
 <option>Facebook</option>
 <option>YouTube</option>
 </select>
-<label>What service do you need?</label>
-<textarea rows="4" placeholder="Describe your request" required></textarea>
-<button type="submit">Send Request</button>
+
+<label data-en="Choose a Service" data-ar="اختر الخدمة">Choose a Service</label>
+<select id="service" required>
+<option value="">Select service</option>
+</select>
+
+<label data-en="Describe Your Request" data-ar="اشرح طلبك">Describe Your Request</label>
+<textarea id="details" rows="4" required placeholder="Tell us about your project..."></textarea>
+
+<button class="submit-btn" type="submit" data-en="Send Request via WhatsApp" data-ar="إرسال الطلب عبر واتساب">Send Request via WhatsApp</button>
+<p class="note" data-en="Your request opens in WhatsApp. Press Send to submit it."
+data-ar="غادي يتحل واتساب برسالة جاهزة. ضغط على إرسال باش يوصلنا الطلب.">
+Your request opens in WhatsApp. Press Send to submit it.
+</p>
 </form>
-<p id="message" style="margin-top:15px;color:#42a5ff"></p>
 </div>
 </section>
+</main>
 
 <footer>
-© 2026 REHOK SMM. All rights reserved.
-<p>Professional Social Media Marketing Services.</p>
+<p>© 2026 <strong>REHOK SMM</strong>. All rights reserved.</p>
+<p data-en="Professional Social Media Services." data-ar="خدمات احترافية لشبكات التواصل الاجتماعي.">Professional Social Media Services.</p>
 </footer>
 
+<a class="whatsapp" href="https://wa.me/212700781964?text=Hello%20REHOK%20SMM%2C%20I%20want%20to%20order%20a%20service."
+target="_blank" rel="noopener" data-en="WhatsApp 💬" data-ar="واتساب 💬">WhatsApp 💬</a>
+
 <script>
+const services = [
+{
+icon:"📊",name:"Instagram Account Audit",
+ar:"تحليل حساب إنستغرام",price:"99 DH",
+desc:"Profile and bio review, content analysis and improvement recommendations.",
+descAr:"مراجعة الملف الشخصي والنبذة وتحليل المحتوى وتقديم نصائح لتحسين الحساب."
+},
+{
+icon:"🎨",name:"Instagram Post Design",
+ar:"تصميم منشور إنستغرام",price:"69 DH",
+desc:"One professional post design with one revision. You provide the content and images.",
+descAr:"تصميم منشور احترافي واحد مع تعديل واحد. أنت توفر النصوص والصور."
+},
+{
+icon:"🎬",name:"Instagram Reels Editing",
+ar:"مونتاج ريلز إنستغرام",price:"149 DH",
+desc:"One edited video up to 60 seconds with text, music and transitions. You provide the footage.",
+descAr:"مونتاج فيديو واحد حتى 60 ثانية مع النصوص والموسيقى والانتقالات. أنت توفر الفيديو الأصلي."
+},
+{
+icon:"🎵",name:"TikTok Video Editing",
+ar:"مونتاج فيديو تيك توك",price:"149 DH",
+desc:"One edited TikTok video up to 60 seconds with captions and effects.",
+descAr:"مونتاج فيديو تيك توك واحد حتى 60 ثانية مع الكتابة والمؤثرات."
+},
+{
+icon:"📘",name:"Facebook Page Setup",
+ar:"إعداد صفحة فيسبوك",price:"199 DH",
+desc:"Page setup, profile and cover images, bio and contact information.",
+descAr:"إنشاء وإعداد الصفحة، صورة البروفايل والغلاف، النبذة ومعلومات التواصل."
+},
+{
+icon:"▶️",name:"YouTube Channel Setup",
+ar:"إعداد قناة يوتيوب",price:"299 DH",
+desc:"Channel setup, profile image, banner, description and basic organization.",
+descAr:"إعداد القناة، صورة البروفايل والغلاف والوصف والتنظيم الأساسي."
+},
+{
+icon:"📱",name:"Social Media Management",
+ar:"إدارة حسابات التواصل الاجتماعي",price:"990 DH / month",
+desc:"One platform, 8 posts and 2 Reels per month, scheduling and a monthly report.",
+descAr:"إدارة منصة واحدة، 8 منشورات و2 ريلز شهرياً مع تنظيم النشر وتقرير شهري."
+}
+];
+
+function renderServices(){
+const grid=document.getElementById("servicesGrid");
+const select=document.getElementById("service");
+const ar=currentLanguage==="ar";
+
+grid.innerHTML="";
+select.innerHTML=`<option value="">${ar?"اختر الخدمة":"Select service"}</option>`;
+
+services.forEach((s,i)=>{
+const name=ar?s.ar:s.name;
+const desc=ar?s.descAr:s.desc;
+grid.innerHTML+=`
+<div class="card">
+<div class="emoji">${s.icon}</div>
+<h3>${name}</h3>
+<p>${desc}</p>
+<div class="price">${s.price}</div>
+<button type="button" onclick="chooseService(${i})">${ar?"اطلب هذه الخدمة":"Order This Service"}</button>
+</div>`;
+select.innerHTML+=`<option value="${s.name}">${name} - ${s.price}</option>`;
+});
+}
+
+function chooseService(index){
+document.getElementById("service").value=services[index].name;
+document.getElementById("platform").value=
+index===0||index===1||index===2?"Instagram":
+index===3?"TikTok":index===4?"Facebook":index===5?"YouTube":"";
+document.getElementById("order").scrollIntoView({behavior:"smooth"});
+}
+
+function setLanguage(lang){
+currentLanguage=lang;
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+document.body.dir=lang==="ar"?"rtl":"ltr";
+
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.textContent=lang==="ar"?el.dataset.ar:el.dataset.en;
+});
+
+document.querySelectorAll("input").forEach(el=>{
+if(el.id==="customerName"){
+el.placeholder=lang==="ar"?"أدخل اسمك":"Enter your name";
+}
+if(el.id==="customerEmail"){
+el.placeholder=lang==="ar"?"أدخل بريدك الإلكتروني":"Enter your email";
+}
+});
+
+document.getElementById("details").placeholder=
+lang==="ar"?"شرح لينا تفاصيل المشروع ديالك...":"Tell us about your project...";
+
+document.getElementById("languageBtn").textContent=
+lang==="ar"?"English":"العربية";
+
+renderServices();
+}
+
+document.getElementById("languageBtn").addEventListener("click",()=>{
+setLanguage(currentLanguage==="en"?"ar":"en");
+});
+
 document.getElementById("requestForm").addEventListener("submit",function(e){
 e.preventDefault();
 
-const name = this.querySelector('input[type="text"]').value;
-const email = this.querySelector('input[type="email"]').value;
-const platform = this.querySelector('select').value;
-const service = this.querySelector('textarea').value;
+const name=document.getElementById("customerName").value.trim();
+const email=document.getElementById("customerEmail").value.trim();
+const platform=document.getElementById("platform").value;
+const service=document.getElementById("service").value;
+const details=document.getElementById("details").value.trim();
 
-const message = `Hello REHOK SMM!
+const message=currentLanguage==="ar"?
+`طلب جديد من REHOK SMM
+الاسم: ${name}
+البريد الإلكتروني: ${email}
+المنصة: ${platform}
+الخدمة: ${service}
+التفاصيل: ${details}`:
+`New REHOK SMM Request
 Name: ${name}
 Email: ${email}
 Platform: ${platform}
-Service: ${service}`;
+Service: ${service}
+Details: ${details}`;
 
-const url = "https://wa.me/212700781964?text=" + encodeURIComponent(message);
-
-window.open(url, "_blank");
+const url="https://wa.me/212700781964?text="+encodeURIComponent(message);
+window.open(url,"_blank");
 });
+
+renderServices();
 </script>
-  <a href="https://wa.me/212700781964?text=Hello%20REHOK%20SMM%2C%20I%20want%20to%20order%20a%20service."
-   target="_blank"
-   style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;z-index:9999;box-shadow:0 4px 12px #000;">
-   WhatsApp 💬
-  </a>
+
 </body>
-  </html>
-  
+</html>
