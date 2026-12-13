@@ -262,7 +262,8 @@ lang==="ar"?"شرح لينا تفاصيل المشروع ديالك...":"Tell us
 
 document.getElementById("languageBtn").textContent=
 lang==="ar"?"English":"العربية";
-
+document.getElementById("platform").options[0].text =
+lang==="ar" ? "اختر المنصة" : "Select platform";
 renderServices();
 }
 
