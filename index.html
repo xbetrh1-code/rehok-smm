@@ -113,9 +113,21 @@ footer{text-align:center;padding:30px;color:#8291a8;border-top:1px solid #202b40
 <script>
 document.getElementById("requestForm").addEventListener("submit",function(e){
 e.preventDefault();
-document.getElementById("message").textContent=
-"Thank you! This is a demo form. Online ordering is coming soon.";
-this.reset();
+
+const name = this.querySelector('input[type="text"]').value;
+const email = this.querySelector('input[type="email"]').value;
+const platform = this.querySelector('select').value;
+const service = this.querySelector('textarea').value;
+
+const message = `Hello REHOK SMM!
+Name: ${name}
+Email: ${email}
+Platform: ${platform}
+Service: ${service}`;
+
+const url = "https://wa.me/212700781964?text=" + encodeURIComponent(message);
+
+window.open(url, "_blank");
 });
 </script>
   <a href="https://wa.me/212700781964?text=Hello%20REHOK%20SMM%2C%20I%20want%20to%20order%20a%20service."
