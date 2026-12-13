@@ -226,7 +226,7 @@ grid.innerHTML+=`
 <div class="price">${ar ? (i===6 ? "990 درهم / الشهر" : s.price.replace("DH","درهم")) : s.price}</div>
 <button type="button" onclick="chooseService(${i})">${ar?"اطلب هذه الخدمة":"Order This Service"}</button>
 </div>`;
-select.innerHTML+=`<option value="${s.name}">${name} - ${s.price}</option>`;
+select.innerHTML+=`<option value="${s.name}">${name} - ${ar ? (i===6 ? "990 درهم / الشهر" : s.price.replace("DH","درهم")) : s.price}</option>`;
 });
 }
 
