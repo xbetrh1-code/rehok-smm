@@ -439,6 +439,9 @@ document.getElementById("clearOrders").addEventListener("click",()=>{
  if(confirm(isAr()?"هل تريد مسح الطلبات التجريبية؟":"Clear all demo requests?")){saveOrders([]);renderOrders();}
 });
 setLanguage("en");
+ document.querySelectorAll("[data-placeholder-en]").forEach(el=>{
+ el.placeholder=isAr()?el.dataset.placeholderAr:el.dataset.placeholderEn;
+});
 renderServices();
 route();
 </script>
