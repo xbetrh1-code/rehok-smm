@@ -342,6 +342,9 @@ function setLanguage(lang){
   const value=el.getAttribute(lang==="ar"?"data-ar":"data-en");
   if(value!==null)el.textContent=value;
  });
+  document.querySelectorAll("[data-placeholder-en][data-placeholder-ar]").forEach(el=>{
+  el.placeholder=lang==="ar"?el.dataset.placeholderAr:el.dataset.placeholderEn;
+ });
  renderServices();
  const current=location.hash;
  if(current.startsWith("#service-"))showService(current.slice(9));
